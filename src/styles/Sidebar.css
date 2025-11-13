@@ -1,0 +1,177 @@
+.sidebar * {
+  transition: all 0.3s ease-in-out;
+}
+
+.sidebar {
+  height: 100vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 1em;
+
+  box-sizing: border-box;
+}
+
+.sidebar .user-profile,
+.sidebar .logout,
+.sidebar .navigation {
+  width: 100%;
+}
+
+.sidebar button,
+.sidebar .link {
+  cursor: pointer;
+}
+
+.sidebar button:hover,
+.sidebar .link:hover {
+  transform: scale(1.1);
+}
+
+.sidebar .user-profile button,
+.sidebar .logout button,
+.sidebar .navigation .link {
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: white;
+  border: none;
+  border-radius: 50%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4em;
+}
+
+.sidebar .user-profile button svg,
+.sidebar .user-profile button img,
+.sidebar .navigation .link svg,
+.sidebar .logout button svg {
+  width: 100%;
+  height: 100%;
+  color: #d3c3b6;
+}
+
+.sidebar .navigation {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.sidebar .navigation .link {
+  background-color: #f9f1e8;
+  padding: 1em;
+}
+
+.sidebar .navigation .link svg {
+  color: #eae0d6;
+  stroke-width: 15px;
+  stroke: #afa59b;
+}
+
+.sidebar .logout button {
+  background-color: #db4d51;
+}
+
+.sidebar .user-profile button,
+.sidebar .navigation .home,
+.sidebar .navigation .favorites,
+.sidebar .navigation .collection,
+.sidebar .navigation .tags,
+.sidebar .logout button {
+  --tooltip-text: "";
+  position: relative;
+}
+
+.sidebar .user-profile button {
+  --tooltip-text: "Profile";
+}
+
+.sidebar .navigation .home {
+  --tooltip-text: "Acceuil";
+}
+
+.sidebar .logout button {
+  --tooltip-text: "Se Déconnecter";
+}
+
+.sidebar .navigation .home {
+  --tooltip-text: "Acceuil";
+}
+
+.sidebar .navigation .favorites {
+  --tooltip-text: "Favoris";
+}
+
+.sidebar .navigation .collection {
+  --tooltip-text: "Ma Collection";
+}
+
+.sidebar .navigation .tags {
+  --tooltip-text: "Catégories";
+}
+
+.sidebar .user-profile button::after,
+.sidebar .navigation .link::after,
+.sidebar .navigation .home::after,
+.sidebar .navigation .favorites::after,
+.sidebar .navigation .collection::after,
+.sidebar .navigation .tags::after,
+.sidebar .logout button::after {
+  content: var(--tooltip-text);
+  position: absolute;
+  left: 100px;
+  background-color: #efe5da;
+  padding: 0.5em 1em;
+  border: solid 3px #d3c3b6;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 400;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(-10px);
+  pointer-events: none;
+  transition: all 0.3s ease;
+  color: black;
+}
+
+.sidebar .user-profile button:hover::after,
+.sidebar .navigation .link:hover::after,
+.sidebar .navigation .home:hover::after,
+.sidebar .navigation .favorites:hover::after,
+.sidebar .navigation .collection:hover::after,
+.sidebar .navigation .tags:hover::after,
+.sidebar .logout button:hover::after {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.sidebar .navigation .home:hover svg,
+.sidebar .navigation .home.active svg {
+  filter: drop-shadow(0px 0px 10px #70b277);
+  color: #70b277;
+}
+
+.sidebar .navigation .favorites:hover svg,
+.sidebar .navigation .favorites.active svg {
+  filter: drop-shadow(0px 0px 10px #f16569);
+  color: #f16569;
+}
+
+.sidebar .navigation .collection:hover svg,
+.sidebar .navigation .collection.active svg {
+  filter: drop-shadow(0px 0px 10px #b09dca);
+  color: #b09dca;
+}
+
+.sidebar .navigation .tags:hover svg,
+.sidebar .navigation .tags.active svg {
+  filter: drop-shadow(0px 0px 10px #4d6a8e);
+  color: #4d6a8e;
+}

@@ -1,0 +1,329 @@
+/*  HomePage.module.css */
+
+.homepage * {
+  transition: all 0.2s ease-in-out;
+}
+
+.homepage {
+  padding: 2em;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 2em;
+
+  background-color: #fcf8f5;
+}
+
+h2 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #74615f;
+}
+
+.search {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+.searchBar {
+  width: 100%;
+  height: 70px;
+  border: none;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  padding: 0 1em;
+  background-color: #f7f0e7;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.searchInput {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: none;
+  font-size: 25px;
+  font-weight: 500;
+  color: #6b6157;
+}
+
+.searchInput:focus {
+  outline: none;
+}
+
+.searchBtn {
+  height: 70px;
+  padding: 0 2em 0 2em;
+  background-color: #6082a0;
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.search svg {
+  height: 40px;
+}
+
+.tagGrid {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 1em 0;
+  gap: 2em;
+  overflow: hidden;
+}
+
+.tagCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  gap: 0.8em;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.tagCard img {
+  height: 80px;
+  aspect-ratio: 0.8;
+  filter: drop-shadow(0 0 8px transparent);
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.tagCard:hover img {
+  transform: translateY(-5px);
+  --hover-color: var(--tag-color);
+  filter: drop-shadow(0 0 8px var(--hover-color));
+}
+
+.tagCard:hover {
+  transform: translateY(-5px);
+}
+
+@keyframes chromaEffect {
+  0% {
+    filter: drop-shadow(0 0 10px rgba(255, 0, 0, 1));
+  }
+  25% {
+    filter: drop-shadow(0 0 10px rgba(0, 255, 0, 1));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(0, 0, 255, 1));
+  }
+  75% {
+    filter: drop-shadow(0 0 10px rgba(255, 255, 0, 1));
+  }
+  100% {
+    filter: drop-shadow(0 0 10px rgba(255, 0, 0, 1));
+  }
+}
+
+.allTagImg:hover {
+  animation: chromaEffect 5s infinite;
+}
+
+.bookSection,
+.tagSection {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 1em;
+}
+
+.sectionBtn {
+  display: flex;
+
+  flex-direction: row;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.sectionBtn button {
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background-color: #f3eae2;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #8d7f77;
+  padding: 1em 2em 1em 2em;
+}
+
+.sectionBtn button:hover {
+  transform: scale(1.05);
+}
+
+.bookGrid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 200px);
+  gap: 3em;
+
+  margin: 1em 2em 0 2em;
+  overflow: visible;
+}
+
+.bookCard {
+  aspect-ratio: 2/3;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+
+  cursor: pointer;
+  overflow: visible;
+  position: relative;
+}
+
+.bookCard:hover {
+  transform: translateY(-5px);
+}
+
+.bookCard .coverImg {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2/3;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.bookCard .coverImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bookCard img {
+  border-radius: 10px;
+}
+
+.bookCard h3 {
+  color: #766e64;
+  font-size: 20px;
+}
+
+.bookCard p {
+  margin-top: 0.5em;
+  color: #b36166;
+}
+
+@media (max-width: 768px) {
+  .search {
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+  }
+
+  .searchBar {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0 1em;
+    background-color: #f7f0e7;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .searchInput {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: none;
+    font-size: 25px;
+    font-weight: 500;
+    color: #6b6157;
+  }
+
+  .searchBtn {
+    height: 50px;
+    aspect-ratio: 1;
+    background-color: #6082a0;
+    color: white;
+    font-size: 15px;
+    border: none;
+    border-radius: 100%;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .search svg {
+    height: 25px;
+    margin: 0;
+  }
+
+  .bookGrid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2em;
+    margin: 1em;
+    overflow: visible;
+  }
+
+  .bookCard {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+  }
+
+  .bookCard .coverImg {
+    flex-shrink: 0;
+    width: auto;
+    height: 100%;
+    aspect-ratio: 2/3;
+  }
+
+  .sectionBtn button {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    height: 40px;
+    width: 40px;
+    background-color: #f3eae2;
+    border-radius: 25px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #8d7f77;
+    padding: 0.5em;
+  }
+
+  .tagGrid {
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding-bottom: 1em;
+  }
+
+  .tagGrid::-webkit-scrollbar {
+    display: none;
+  }
+}

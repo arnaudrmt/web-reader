@@ -1,0 +1,10 @@
+/* Move the @import statement to the top */
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=MuseoModerno:wght@300;400;500;600;700&display=swap");
+
+@font-face {
+  font-family: "Fabyen Demo";
+  src: url("../assets/fonts/FabyenDemo.ttf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}

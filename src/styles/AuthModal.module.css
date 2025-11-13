@@ -1,0 +1,159 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.modal {
+  background: #efe5da;
+  padding: 2.5rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  font-family: "MuseoModerno", sans-serif;
+  animation: modalFadeIn 0.3s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  background: transparent;
+  color: #607f9e;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 0.4rem;
+  transition: all 0.2s ease;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeButton:hover {
+  background-color: rgba(96, 127, 158, 0.1);
+  color: #30506a;
+  transform: rotate(90deg);
+}
+
+.modal h2 {
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #30506a;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.modal input {
+  padding: 1rem;
+  border: 2px solid rgba(96, 127, 158, 0.2);
+  background-color: #fcf8f5;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  font-family: "MuseoModerno", sans-serif;
+}
+
+.modal input:focus {
+  outline: none;
+  border-color: #607f9e;
+  box-shadow: 0 0 0 3px rgba(96, 127, 158, 0.1);
+}
+
+.modal button {
+  padding: 1rem;
+  background-color: #607f9e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: "MuseoModerno", sans-serif;
+  font-weight: 500;
+}
+
+.modal button:hover {
+  background-color: #30506a;
+  transform: translateY(-1px);
+}
+
+.googleButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+  background-color: white !important;
+  color: #333 !important;
+  border: 2px solid rgba(96, 127, 158, 0.2) !important;
+  font-weight: 500;
+}
+
+.googleButton:hover {
+  background-color: #f8f9fa !important;
+  border-color: #607f9e !important;
+  transform: translateY(-1px);
+}
+
+.googleButton img {
+  width: 24px;
+  height: 24px;
+}
+
+.error {
+  color: #dc3545;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  background-color: rgba(220, 53, 69, 0.1);
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid rgba(220, 53, 69, 0.2);
+}
+
+.switchButton {
+  background: none !important;
+  border: none !important;
+  color: #607f9e !important;
+  padding: 0 !important;
+  font-size: inherit;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.switchButton:hover {
+  color: #30506a !important;
+  text-decoration: underline;
+}

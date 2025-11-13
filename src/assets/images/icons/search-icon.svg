@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  {/* Lens part with fill and stroke */}
+                  <circle cx="10" cy="10" r="8" fill="#d2d3d5" stroke="#898784" strokeWidth="4" />
+                  
+                  {/* Handle of the magnifying glass */}
+                  <line x1="15" y1="15" x2="21" y2="21" stroke="#898784" strokeWidth="4" />
+                </svg>
